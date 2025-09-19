@@ -68,3 +68,14 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+
+
+Sử dụng API từ trang web https://regres.in/ để tạo website.
+Sử dụng framework để tạo 1 màn hình website cơ bản gồm 
+
+     1. Login
+     2. Thêm, sửa, xóa, hiển thị all, tìm kiếm user
+     3 sắp xếp theo first name
+     4. import User từ file .csv
+     5. export user ra file .csv
